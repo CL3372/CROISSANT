@@ -1,0 +1,48 @@
+body {
+  background-color: #fff3d8;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  color: #5c3d1e;
+  margin: 0;
+  padding: 40px 20px;
+  
+ 
+}
+h1 
+{background-color: #f8d7a4;
+  color: #8b5e34;
+  font-size: 48px;
+  
+}
+
+p {
+  max-width: 650px;
+  margin: 20px auto;
+  font-size: 18px;
+  line-height: 1.6;
+  text-align: center;
+}
+
+nav {
+  margin-top: 30px;
+}
+
+nav a {
+  color: #8b5e34;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+.croissant-photo {
+  max-width: 100%;
+  width: 500px;
+  border-radius: 12px;
+  display: block;
+  margin: 30px auto;
+}
+
